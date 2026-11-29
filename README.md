@@ -8,10 +8,7 @@
 
 Ниже видео, созданное в **Blender**. Финальный монтаж (добавление звука) был выполнен в **CapCut**.
 
-<video width="100%" max-width="800px" controls>
-  <source src="./Balls_And_Girl.mp4" type="video/mp4">
-  Ваш браузер не поддерживает воспроизведение видео.
-</video>
+![Демонстрация анимации](./Balls_And_Girl.mp4)
 
 ---
 
