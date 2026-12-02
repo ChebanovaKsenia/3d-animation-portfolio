@@ -8,7 +8,9 @@
 
 Ниже видео, созданное в **Blender**. Финальный монтаж (добавление звука) был выполнен в **CapCut**.
 
-![Демонстрация анимации](./Balls_And_Girl.mp4)
+<a href="https://www.youtube.com/watch?v=QTbzQCMcuh0" target="_blank">
+  <img src="https://img.youtube.com/vi/QTbzQCMcuh0/maxresdefault.jpg" alt="Демонстрация анимации" width="100%" max-width="700px">
+</a>
 
 ---
 
